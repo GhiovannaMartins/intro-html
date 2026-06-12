@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Iframes</title>
+</head>
+
+<body>
+    <h1> Conhecendo o elemento iframe</h1>
+    <p> O elemento <code>&lt;iframe&gt;</code> pemite incorporar outra pagina <strong>HTML</strong> dentro da página
+        atual.</p>
+
+    <h2>Criando iframe do youtube</h2>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/ghTrp1x_1As?si=_jCuMDHk5BD0mdyO"
+        title="Video do canal da rocketseat sobre APIS" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <hr>
+    <h2 style="color: blue;">Adicionando um frame do maps</h2>
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d233879.9577836532!2d-46.821155548095675!3d-23.662567464687196!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce4342a62b8dcb%3A0x23bfab3d4d7de0e8!2sPetshop%20-%20Petlove%20-%20Grande%20ABC!5e0!3m2!1spt-BR!2sbr!4v1780966714247!5m2!1spt-BR!2sbr"
+        width="800" height="600" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <hr>
+    <h2> Exemplo de página interna </h2>
+    <iframe src="04-imagem.html" frameborder="0" width="700" height="800"></iframe>
+    <hr>
+    <h2>Galeria de imagem com iframe</h2>
+    <iframe src="assets/img/imagem-abistrata-folhagem-desktop.jpg" width="600" height="400" name="meuframe"></iframe>
+
+    <a href="assets/img/foto-pessoas-codigo.jpg" target="meuframe">imagem 1</a>
+    <a href="assets/img/imagem-abistrata-folhagem-desktop.jpg" target="meuframe">imagem 2</a>
+</body>
+
+</html>

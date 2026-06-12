@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Trabalhando com formularios </title>
+</head>
+
+<body>
+    <h1> Conhecendo o formulário</h1>
+    <hr>
+    <h2> Form</h2>
+    <hr>
+    <p> No HTML, a tag <code> &lt;form &gt;</code> serve para coletar dados do usuários e envia-los para algum destino,
+        normalmente um servidor ou uma aplicação web.</p>
+    <!-- O atributo action - define para onde os dados coletados serão enviados -->
+    <form action="">
+
+        <!-- O elemento input - É utilizado para criar uma caixa onde o  usuário poderá inserir a informação solicitada
+   Atributo type - É utilizado para definir o tipo de campo ou comportamento do input.-->
+        <input type="text" placeholder=" Ex: Ana da Silva">
+        <br>
+
+
+        <!-- O elemento label (etiqueta) - É responsável por identificar o campo de um formulario. Esse recurso diferente no placeholder, é totalmente acessivel (leitores de tela)-->
+
+        <label for="password"> Senha</label>
+        <input type="password" placeholder=" Digite sua senha" id="password">
+        <br>
+        <label for="confirmar-password"> Confirmar senha</label>
+        <input type="password" placeholder="confirme sua senha" id="confirmar-password">
+        <button type="submit">Enviar</button>
+    </form>
+    <hr>
+
+    <h2>Faça Login</h2>
+    <form>
+        <label for="email"> Email:</label> <br>
+        <input type="email" placeholder="seu@email.com" id="email"><br>
+
+        <label for="login-password">Senha:</label> <br>
+        <input type="password" placeholder="********" id="login-password">
+        <button type="submit">Entrar</button>
+    </form>
+    <hr>
+    <h2>Cadastre-se</h2>
+    <form>
+        <label for="name">Nome</label>
+        <input type="text" placeholder=" Ex: Giovanna Banana" id="name" required> <br>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="seu@email.com" required> <br>
+
+        <label for="password">Senha (minimo 8 caracteres)</label><br>
+        <input type="password" id="password" placeholder="********" required minlength="8"> <br>
+
+        <label for="aceitar-termos">Li e aceito os termos</label> <br>
+        <input type="checkbox" id="aceitar-termos" required>
+
+        <button type="submit">Cadastrar</button>
+    </form>
+    <hr>
+    <h2> Testando outros recursos do formularios</h2>
+    <form>
+        <input type="radio" id="html" value="HTML" name="linguagem">
+        <label for="html">HTML</label><br>
+
+        <input type="radio" id="css" value="CSS" name="linguagem">
+        <label for="css">CSS</label><br>
+
+        <input type="radio" id="js" value="JavaScript" name="linguagem">
+        <label for="js">JavaScript</label><br>
+
+        <label for="mensagem"> Deixe sua mensagem</label><br>
+<textarea name="mensagem" id="mensagem" placeholder="Olá, digite sua mensagem" rows="5" cols="40"></textarea> <br>
+<button type="submit"> enviar mensagem </button><br>
+
+    </form>
+</body>
+
+</html>

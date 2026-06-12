@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Trabalhando com links </title>
+</head>
+
+<body>
+    <h1> Conhecendo o elemento de navegação </h1>
+    <hr>
+    <h2> Definição de link </h2>
+    <p> Um link é um elemento que permite navegar de uma <strong> página,</strong> <strong>documento</strong> ou
+        <strong>recurso</strong> para outro.
+    </p>
+    <p> No HTML, usamos os links para:
+    <ul>
+        <li> Levar os usuários para outra página do site</li>
+        <li> Iniciar download de arquivos</li>
+        <li> Abrir aplicativos como e-mail ou telefone</li>
+    </ul>
+    <h2> Conhecendo o elemento "a"</h2>
+    <p> O elemento para criar links é a tag a (anchor)</p>
+
+    <p> href - hypertext reference </p>
+    <p> target - Define onde o conteúdo do link será aberto quando o usuário clicar nele
+    <ul>
+        <il><strong>_self</strong>: Valor padrão do navegador. Indica que o navegador será aberto na mesma aba.</il>
+        <li><strong>_blank</strong>: Abre o link em uma nova aba/janela dependendo do navegador.</li>
+        <li><strong>_parent</strong>: Usamos quando a página está dentro de um <code>frame/iframe</code> ou seja, o link
+            abre o frame no pai.</li>
+        <li><strong>_top</strong>: Ele abre o link ocupando toda a janela do navegador, saindo de todos os frames.</li>
+    </ul>
+
+    </p>
+
+    <a href="https://www.google.com" target="_blank"> Acesse o site do google </a>
+
+    <h3> Navegação interna </h3>
+    <hr>
+
+    <a href="04-imagem.html"> Saiba mais sobre imagens</a>
+
+    <p> OBS: Sempre que a navegaçaõ apontar para um site externo, utilizamos o protocolo (https). Quando a navegação
+        seja interna, utilizamos apenas o nome ou indicamos o caminho do arquivo. </p>
+
+    <hr>
+    <h2> Explorando mais ideias com o elemento de link</h2>
+    <h3> Usando o elemento de link para download</h3>
+    <a href="assets/img/foto-pessoas-codigo.jpg" download>Baixe a imagem clicando aqui.</a>
+    <a href="assets/img/foto-pessoas-codigo.jpg" download="pessoas-codigo"> Clique aqui</a>
+
+    <h3> Acessando aplicativos</h3>
+    <p> Acessando/abrindo e-mail</p>
+    <p>
+        <!-- mail -->
+<a href="mailto:giomartins@exemplo.com"> E-mail:giomartins@exemplo.com</a> 
+</p>
+<p> Acessando/abrindo o telefone</p>
+<p>
+    <a href="tel +5511915552158"> Celular (11) 91555-2158</a>
+</p>
+<p>
+    <a href="https://wa.me/5511915552158" target="_blank"> Entre em contato com a Ghiovanna</a>
+</p>
+<hr>
+<a href=""> Elemento 1 </a>
+<a href=""> Elemento 2 </a>
+<p> A tag <code> a </code> é um elemento do tipo <strong> inline</strong>
+</p>
+<a href="https://unsplash.com" target="_blank">
+    <img src="assets/img/imagem-abistrata-folhagem-desktop.jpg" alt="reflexo de uma arvore na água" height="100" width="100">
+</a>
+</body>
+
+</html>
